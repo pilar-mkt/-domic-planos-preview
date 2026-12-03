@@ -212,7 +212,10 @@ document.querySelectorAll('form.mock').forEach(f=>{
     btn.disabled=true;btn.textContent=f.dataset.sending;
   });
 });
-if(params.get('sent')==='1'){const lang=params.get('lang')==='es'?'es':'en',f=document.querySelector('form.mock[data-lang='+lang+']');if(f){f.classList.add('sent');requestAnimationFrame(()=>f.scrollIntoView({block:'center'}))}}
+if(params.get('sent')==='1'){const lang=params.get('lang')==='es'?'es':'en',f=document.querySelector('form.mock[data-lang='+lang+']');if(f){f.classList.add('sent');requestAnimationFrame(()=>f.scrollIntoView({block:'center'}))}
+  let fired=false;try{fired=sessionStorage.getItem('domic_plans_lead')==='1'}catch(e){}
+  if(!fired){const send=()=>{if(typeof window.fbq==='function'){window.fbq('track','Lead',{content_name:'Plans upload',content_category:'DOMIC landing',language:lang});try{sessionStorage.setItem('domic_plans_lead','1')}catch(e){}return true}return false};
+    if(!send()){let n=0;const t=setInterval(()=>{if(send()||++n>20)clearInterval(t)},250)}}}
 })();
 </script>
 </body>
