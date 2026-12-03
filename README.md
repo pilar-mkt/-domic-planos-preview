@@ -1,6 +1,6 @@
 # DOMIC Experiences · Landing para subir planos
 
-Landing minimalista para que los clientes de DOMIC envíen sus planos. Cada envío llega por email a **hello@domicexp.com**, con los datos del formulario y los planos como adjuntos. Sigue el estilo de domicexperiences.com: tipografía Inter, paleta oscura y crema, botón bronce.
+Landing minimalista para que los clientes de DOMIC envíen sus planos. Cada envío llega por email a **hello@domicexp.com** y **sales@domicexp.com** (en copia), con los datos del formulario y los planos como adjuntos. Sigue el estilo de domicexperiences.com: tipografía Inter, paleta oscura y crema, botón bronce.
 
 ## Archivos
 
@@ -15,7 +15,7 @@ Landing minimalista para que los clientes de DOMIC envíen sus planos. Cada env�
 
 El formulario envía a [FormSubmit](https://formsubmit.co), un servicio gratuito sin cuenta que reenvía cada envío por email:
 
-- **Para:** hello@domicexp.com
+- **Para:** hello@domicexp.com, con copia a sales@domicexp.com
 - **Asunto:** "New plans received · DOMIC landing (EN)" o "Nuevos planos recibidos · Landing DOMIC (ES)"
 - **Contenido:** nombre, email, teléfono, ubicación, tipo de proyecto, arquitecto, comentarios e idioma, en una tabla. Cada plano va como adjunto (Plan 1, Plan 2…).
 - **Responder:** el mail se puede contestar directo al cliente.
