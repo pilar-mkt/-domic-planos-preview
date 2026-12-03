@@ -1,12 +1,14 @@
-<!-- DOMIC · Plans upload · ES · paste into a GHL Custom Code element -->
+<!-- DOMIC · Plans upload · ES · paste into a GHL Custom Code element (full-width section) -->
+<!-- Submissions are emailed to hello@domicexp.com (cc sales@domicexp.com) via FormSubmit -->
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&display=swap" rel="stylesheet">
 
 <style>
+
   .domic-plans,.domic-plans *{box-sizing:border-box}
-  .domic-plans{--night:#161b19;--chalk:#f0eee8;--quiet:#b9c0b9;--line:#3a433d;--sand:#d5c5ae;
-    width:100vw!important;max-width:none!important;margin-left:calc(50% - 50vw)!important;margin-top:-40px!important;margin-bottom:-40px!important;
+  .domic-plans{width:100vw!important;max-width:none!important;margin-left:calc(50% - 50vw)!important;
+    --night:#161b19;--chalk:#f0eee8;--quiet:#b9c0b9;--line:#3a433d;--sand:#d5c5ae;
     overflow:clip;background:radial-gradient(ellipse 900px 700px at 88% -120px,rgba(214,173,105,.09),transparent 70%) no-repeat,var(--night);color:var(--chalk);font-family:Inter,Arial,sans-serif;-webkit-font-smoothing:antialiased}
   .domic-plans :where(h1,h2,h3,p,ol,ul){margin:0;padding:0}
   .domic-plans a{color:inherit}
@@ -80,6 +82,24 @@
     .domic-plans .mobile-action .key-face{min-height:45px;padding:8px 18px}
   }
   @media(prefers-reduced-motion:reduce){.domic-plans .key-face,.domic-plans .mobile-action{transition:none}}
+
+.domic-plans .mock{color:#29352f;font-family:Inter,Arial,sans-serif;padding:14px 12px 10px}
+.domic-plans .mock h3{margin:0 0 22px;font-size:22px;font-weight:650;letter-spacing:-.02em}
+.domic-plans .mock .row{margin-bottom:16px}.domic-plans .mock .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.domic-plans .mock label{display:block;font-size:13px;font-weight:550;color:#3d463f}
+.domic-plans .mock input:not([type=radio]):not([type=file]),.domic-plans .mock select,.domic-plans .mock textarea{display:block;width:100%;margin-top:7px;border:1px solid #979e96;background:#f8f7f2;border-radius:6px;padding:13px 12px;font:inherit;font-size:15px;color:inherit}
+.domic-plans .mock textarea{resize:vertical}
+.domic-plans .mock fieldset{border:0;margin:4px 0 16px;padding:0}.domic-plans .mock legend{font-size:13px;font-weight:550;color:#3d463f;margin-bottom:8px}
+.domic-plans .mock .ck{display:inline-flex;align-items:center;gap:8px;margin-right:22px;font-weight:400;font-size:15px}.domic-plans .mock .ck input{accent-color:#73583b;width:18px;height:18px}
+.domic-plans .mock .drop{position:relative;display:grid;gap:6px;justify-items:center;text-align:center;margin-bottom:16px;padding:26px 16px;border:1.5px dashed #a39276;border-radius:8px;background:#f4f2ec;cursor:pointer}
+.domic-plans .mock .drop input{position:absolute;inset:0;opacity:0;cursor:pointer}
+.domic-plans .mock .drop b{font-size:15px;color:#29352f}.domic-plans .mock .drop span{font-weight:400;font-size:14px;color:#5d685f}.domic-plans .mock .drop u{color:#73583b}.domic-plans .mock .drop em{font-style:normal;font-size:12px;color:#7a847b}
+.domic-plans .mock button{width:100%;border:0;border-radius:7px;padding:15px;background:#73583b;color:#fff;font:inherit;font-size:15px;font-weight:650;cursor:pointer}
+.domic-plans .mock button:hover{background:#5f4830}
+.domic-plans .mock .ok{display:none;margin:0;padding:18px;border-radius:7px;background:#e3e8df;font-size:16px;line-height:1.5;color:#2f4a33}.domic-plans .mock.sent>*:not(.ok){display:none}.domic-plans .mock.sent .ok{display:block}
+.domic-plans .mock .err{margin:0 0 12px;min-height:0;font-size:14px;color:#87372c}.domic-plans .mock .err:empty{display:none}
+.domic-plans .mock button:disabled{opacity:.6;cursor:wait}
+@media(max-width:600px){.domic-plans .mock .two{grid-template-columns:1fr}}
 </style>
 
 <main class="domic-plans" lang="es">
@@ -119,19 +139,26 @@
         <small class="note">Tus planos se usan solo para preparar tu propuesta y nunca se comparten fuera de nuestro equipo.</small>
       </div>
       <div class="form-card">
-        <!-- GHL form embed: replace FORM_ID_ES with the form ID (Sites > Forms > Integrate) -->
-        <iframe
-          src="https://api.leadconnectorhq.com/widget/form/FORM_ID_ES"
-          id="inline-FORM_ID_ES"
-          data-layout="{'id':'INLINE'}"
-          data-trigger-type="alwaysShow"
-          data-activation-type="alwaysActivated"
-          data-deactivation-type="neverDeactivate"
-          data-form-name="DOMIC Planos ES"
-          data-layout-iframe-id="inline-FORM_ID_ES"
-          data-form-id="FORM_ID_ES"
-          title="Sube tus planos."></iframe>
-        <script src="https://link.msgsndr.com/js/form_embed.js"></script>
+        <form class="mock" action="https://formsubmit.co/hello@domicexp.com" method="POST" enctype="multipart/form-data" target="_top" data-lang="es" data-sending="Enviando…" data-big="Tus archivos superan los 10 MB en total. Envía menos archivos o más livianos." data-req="Completa nombre, email y teléfono, y adjunta al menos un plano." novalidate>
+<input type="hidden" name="_subject" value="Nuevos planos recibidos · Landing DOMIC (ES)">
+<input type="hidden" name="_template" value="table">
+<input type="hidden" name="_captcha" value="false">
+<input type="hidden" name="_cc" value="sales@domicexp.com">
+<input type="hidden" name="_next" value="">
+<input type="hidden" name="Language" value="ES">
+<input type="text" name="_honey" tabindex="-1" autocomplete="off" style="display:none">
+<h3>Cuéntanos sobre tu proyecto</h3>
+<div class="row"><label>Nombre completo<input name="Name" autocomplete="name" required></label></div>
+<div class="row two"><label>Email<input type="email" name="email" autocomplete="email" required></label><label>Teléfono<input type="tel" name="Phone" autocomplete="tel" required></label></div>
+<div class="row two"><label>Ubicación del proyecto<input name="Project location"></label><label>Tipo de proyecto<select name="Project type"><option>Residencial</option><option>Comercial</option><option>Multifamiliar</option></select></label></div>
+<fieldset><legend>¿Trabajas con un arquitecto o diseñador?</legend><label class="ck"><input type="radio" name="Working with architect or designer" value="Sí">Sí</label><label class="ck"><input type="radio" name="Working with architect or designer" value="No">No</label></fieldset>
+<label class="drop"><input type="file" class="picker" multiple accept=".pdf,.dwg,.jpg,.jpeg,.png"><b>Sube tus planos</b><span>Arrastra tus archivos aquí o <u>búscalos</u></span><em>PDF, DWG, JPG o PNG · hasta 10 MB en total</em></label>
+<div class="file-slots" hidden></div>
+<div class="row"><label>Comentarios (opcional)<textarea name="Comments" rows="3"></textarea></label></div>
+<p class="err" role="alert"></p>
+<button type="submit">Enviar mis planos</button>
+<p class="ok" role="status">Gracias. Tus planos ya están en camino a nuestro equipo. Te contactaremos a la brevedad.</p>
+</form>
       </div>
     </div>
   </section>
@@ -159,5 +186,28 @@
   const update=()=>{const v=!heroVisible&&!uploadVisible;bar.classList.toggle('is-visible',v);bar.setAttribute('aria-hidden',String(!v));bar.querySelector('a').tabIndex=v?0:-1};
   new IntersectionObserver(([e])=>{heroVisible=e.isIntersecting;update()},{threshold:0.15}).observe(root.querySelector('.hero .primary'));
   new IntersectionObserver(([e])=>{uploadVisible=e.isIntersecting;update()},{threshold:0}).observe(root.querySelector('#plans'));
+})();
+</script>
+<script>
+(()=>{const MAX=10*1024*1024;let qs=location.search;try{qs=window.top.location.search}catch(e){}const params=new URLSearchParams(qs);
+document.querySelectorAll('form.mock').forEach(f=>{
+  const picker=f.querySelector('.picker'),drop=f.querySelector('.drop'),slots=f.querySelector('.file-slots'),em=drop.querySelector('em'),hint=em.textContent,err=f.querySelector('.err'),btn=f.querySelector('[type=submit]');let files=[];
+  const show=()=>{em.textContent=files.length?files.map(x=>x.name).join(', '):hint};
+  picker.addEventListener('change',()=>{files=[...picker.files];show();err.textContent=''});
+  ['dragenter','dragover'].forEach(e=>drop.addEventListener(e,ev=>{ev.preventDefault()}));
+  drop.addEventListener('drop',ev=>{ev.preventDefault();files=[...ev.dataTransfer.files];show();err.textContent=''});
+  f.addEventListener('submit',ev=>{
+    const need=[...f.querySelectorAll('[required]')].some(i=>!i.value.trim())||!f.querySelector('[name=email]').checkValidity();
+    if(need||!files.length){ev.preventDefault();err.textContent=f.dataset.req;return}
+    if(files.reduce((a,x)=>a+x.size,0)>MAX){ev.preventDefault();err.textContent=f.dataset.big;return}
+    // one named file input per plan so each arrives as its own attachment
+    slots.replaceChildren();picker.removeAttribute('name');
+    files.forEach((file,i)=>{const dt=new DataTransfer();dt.items.add(file);const inp=document.createElement('input');inp.type='file';inp.name='Plan '+(i+1);inp.files=dt.files;slots.append(inp)});
+    let here=location.href;try{here=window.top.location.href}catch(e){}const back=new URL(here);back.search='?sent=1&lang='+f.dataset.lang;back.hash='plans';
+    f.querySelector('[name=_next]').value=back.href;
+    btn.disabled=true;btn.textContent=f.dataset.sending;
+  });
+});
+if(params.get('sent')==='1'){const lang=params.get('lang')==='es'?'es':'en',f=document.querySelector('form.mock[data-lang='+lang+']');if(f){f.classList.add('sent');requestAnimationFrame(()=>f.scrollIntoView({block:'center'}))}}
 })();
 </script>

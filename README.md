@@ -9,7 +9,7 @@ Landing minimalista para que los clientes de DOMIC envíen sus planos. Cada env�
 | `web/domic-plans-en.html` | **Versión final en inglés** para subir al sitio de DOMIC. |
 | `web/domic-plans-es.html` | **Versión final en español** para subir al sitio de DOMIC. |
 | `index.html` | Vista previa con selector English / Español (GitHub Pages). También envía de verdad a hello@domicexp.com. |
-| `ghl/` | Versiones anteriores para GoHighLevel. Ya no hacen falta si se usan las de `web/`. |
+| `ghl/domic-plans-en.html` / `ghl/domic-plans-es.html` | **Versiones para GHL** (elemento Custom Code). Mismo envío por email que las de `web/`. |
 
 ## Cómo llegan los planos
 
@@ -29,7 +29,15 @@ El **primer envío** no llega como formulario: FormSubmit manda a hello@domicexp
 
 Recomendado después de activar: FormSubmit envía un código alias (cadena aleatoria). Reemplazar `hello@domicexp.com` en el `action` del formulario por ese código para que el email no quede visible en el código de la página.
 
-## Subirlo al sitio (Astro)
+## Subirlo a GHL (mismo lugar que la privacy policy)
+
+1. En GHL, abrir el sitio o funnel donde está la privacy policy (Sites > Websites o Funnels).
+2. Agregar una página nueva: nombre "Plans", ruta `/plans` (y otra "Planos", ruta `/planos` para español).
+3. En la página, agregar una sección de ancho completo, sin padding, y adentro un elemento **Custom JS/HTML**.
+4. Pegar el contenido completo de `ghl/domic-plans-en.html` (o `-es`). Guardar y publicar.
+5. El dominio ya está conectado vía GoDaddy, así que la página queda en el mismo dominio que la privacy policy. Solo hace falta tocar GoDaddy si se quiere un subdominio nuevo (CNAME hacia GHL).
+
+## Subirlo a un sitio propio (Astro u otro)
 
 Las páginas son HTML completos e independientes. Opciones:
 
