@@ -144,7 +144,7 @@
         <small class="note">Tus planos se usan solo para preparar tu propuesta y nunca se comparten fuera de nuestro equipo.</small>
       </div>
       <div class="form-card">
-        <form class="mock" action="https://formsubmit.co/hello@domicexp.com" method="POST" enctype="multipart/form-data" data-lang="es" data-sending="Enviando…" data-big="Tus archivos superan los 10 MB en total. Envía menos archivos o más livianos." data-req="Completa nombre, email y teléfono, y adjunta al menos un plano." novalidate>
+        <form class="mock" action="https://formsubmit.co/hello@domicexp.com" method="POST" enctype="multipart/form-data" data-lang="es" data-sending="Enviando…" data-big="Tus archivos superan los 10 MB en total. Envía menos archivos o más livianos." data-req="Completa nombre, email y teléfono." novalidate>
 <input type="hidden" name="_subject" value="Nuevos planos recibidos · Landing DOMIC (ES)">
 <input type="hidden" name="_template" value="table">
 <input type="hidden" name="_captcha" value="false">
@@ -157,7 +157,7 @@
 <div class="row two"><label>Email<input type="email" name="email" autocomplete="email" required></label><label>Teléfono<input type="tel" name="Phone" autocomplete="tel" required></label></div>
 <div class="row two"><label>Ubicación del proyecto<input name="Project location"></label><label>Tipo de proyecto<select name="Project type"><option>Residencial</option><option>Comercial</option><option>Multifamiliar</option></select></label></div>
 <fieldset><legend>¿Trabajas con un arquitecto o diseñador?</legend><label class="ck"><input type="radio" name="Working with architect or designer" value="Sí">Sí</label><label class="ck"><input type="radio" name="Working with architect or designer" value="No">No</label></fieldset>
-<label class="drop"><input type="file" class="picker" multiple accept=".pdf,.dwg,.jpg,.jpeg,.png"><b>Sube tus planos</b><span>Arrastra tus archivos aquí o <u>búscalos</u></span><em>PDF, DWG, JPG o PNG · hasta 10 MB en total</em></label>
+<label class="drop"><input type="file" class="picker" multiple accept=".pdf,.dwg,.jpg,.jpeg,.png"><b>Sube tus planos</b><span>Arrastra tus archivos aquí o <u>búscalos</u></span><em>Opcional · PDF, DWG, JPG o PNG · hasta 10 MB en total</em></label>
 <div class="file-slots" hidden></div>
 <div class="row"><label>Comentarios (opcional)<textarea name="Comments" rows="3"></textarea></label></div>
 <p class="err" role="alert"></p>
@@ -202,7 +202,7 @@ document.querySelectorAll('form.mock').forEach(f=>{
   drop.addEventListener('drop',ev=>{ev.preventDefault();files=[...ev.dataTransfer.files];show();err.textContent=''});
   f.addEventListener('submit',ev=>{
     const need=[...f.querySelectorAll('[required]')].some(i=>!i.value.trim())||!f.querySelector('[name=email]').checkValidity();
-    if(need||!files.length){ev.preventDefault();err.textContent=f.dataset.req;return}
+    if(need){ev.preventDefault();err.textContent=f.dataset.req;return}
     if(files.reduce((a,x)=>a+x.size,0)>MAX){ev.preventDefault();err.textContent=f.dataset.big;return}
     // one named file input per plan so each arrives as its own attachment
     slots.replaceChildren();picker.removeAttribute('name');
