@@ -1,6 +1,6 @@
 # DOMIC Experiences · Landing para subir planos
 
-Landing minimalista para que los clientes de DOMIC envíen sus planos. Cada envío llega por email a **hello@domicexp.com** y **sales@domicexp.com** (en copia), con los datos del formulario y los planos como adjuntos. Sigue el estilo de domicexperiences.com: tipografía Inter, paleta oscura y crema, botón bronce.
+Landing minimalista para que los clientes de DOMIC envíen sus planos. Cada envío llega por email a **sales@domicexp.com** y **hello@domicexp.com** (en copia), con los datos del formulario y los planos como adjuntos. Sigue el estilo de domicexperiences.com: tipografía Inter, paleta oscura y crema, botón bronce.
 
 ## Archivos
 
@@ -15,7 +15,7 @@ Landing minimalista para que los clientes de DOMIC envíen sus planos. Cada env�
 
 El formulario envía a [FormSubmit](https://formsubmit.co), un servicio gratuito sin cuenta que reenvía cada envío por email:
 
-- **Para:** hello@domicexp.com, con copia a sales@domicexp.com
+- **Para:** sales@domicexp.com, con copia a hello@domicexp.com
 - **Asunto:** "New plans received · DOMIC landing (EN)" o "Nuevos planos recibidos · Landing DOMIC (ES)"
 - **Contenido:** nombre, email, teléfono, ubicación, tipo de proyecto, arquitecto, comentarios e idioma, en una tabla. Cada plano va como adjunto (Plan 1, Plan 2…).
 - **Responder:** el mail se puede contestar directo al cliente.
@@ -25,9 +25,9 @@ Después de enviar, el cliente vuelve a la misma página y ve el mensaje de grac
 
 ## Activación (una sola vez)
 
-El **primer envío** no llega como formulario: FormSubmit manda a hello@domicexp.com un email de confirmación. Alguien con acceso a esa casilla tiene que hacer clic en **Activate Form**. Desde ese momento todos los envíos llegan normalmente.
+El **primer envío** no llega como formulario: FormSubmit manda a sales@domicexp.com un email de confirmación. Alguien con acceso a esa casilla tiene que hacer clic en **Activate Form**. Desde ese momento todos los envíos llegan normalmente.
 
-Recomendado después de activar: FormSubmit envía un código alias (cadena aleatoria). Reemplazar `hello@domicexp.com` en el `action` del formulario por ese código para que el email no quede visible en el código de la página.
+Recomendado después de activar: FormSubmit envía un código alias (cadena aleatoria). Reemplazar `sales@domicexp.com` en el `action` del formulario por ese código para que el email no quede visible en el código de la página.
 
 ## Subirlo a GHL (mismo lugar que la privacy policy)
 
